@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Archictural Artifacts</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400&family=Playfair+Display&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background-color: #444444;
+      font-family: 'DM Sans', sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 40px;
+      height: 64px;
+      background-color: #e4e4e4;
+      border-bottom: 1px solid #d0d0d0;
+    }
+
+    header h1 {
+      font-size: 1.4rem;
+      font-weight: 400;
+      color: #222;
+      letter-spacing: 0.03em;
+    }
+
+    nav {
+      display: flex;
+      gap: 28px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #555;
+      font-size: 15px;
+      letter-spacing: 0.04em;
+      transition: color 0.2s;
+    }
+
+    nav a:hover { color: #111; text-decoration: underline; }
+
+    main {
+        flex: 1;
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        padding: 40px 0;
+    }
+
+    .content {
+        color: #e4e4e4;
+        width: 60%;
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    .bottom-link {
+        position: fixed;
+        bottom: 48px; /* sits just above the footer */
+        right: 40px;
+        color: #e4e4e4;
+        font-family: 'DM Sans', sans-serif;
+        font-size: 15px;
+        text-decoration: none;
+        transition: color 0.2s;
+    }
+
+    .bottom-link:hover {
+        text-decoration: underline;
+    }
+
+    main hr {
+        margin: 24px 0;
+        border: none;
+        border-top: 1px solid #fff;
+    }
+
+    main h3 {
+        margin-bottom: 16px;
+        font-style: italic;
+    }
+
+    .content ul {
+        margin-left: 30px;
+        margin-top: 8px;
+        list-style-type: disc;
+    }
+
+    footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 40px;
+      height: 32px;
+      background-color: #e4e4e4;
+      border-top: 1px solid #d0d0d0;
+      font-size: 0.7rem;
+      color: #777;
+      letter-spacing: 0.03em;
+    }
+
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Architectural Artifacts</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Work</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="content">
+        <h3>Introduction</h3>
+        <p>Hi. My name's Lane Turner. I'm a Software Engineer with extensive experience in .NET backend development and database management.
+        One of my favorite things about software is thinking about how all the individual pieces fit together, and how to design the best
+        system. Of course, there's no silver bullet. Everything comes with tradeoffs, but it wouldn't be any fun if it were easy would it?
+        </p>
+        <hr>
+        <h3>A little more</h3>
+        <p>In my free time, I'm usually playing beach volleyball, going to the gym, or hanging out with family and friends. Obviously I have 
+            a knack for also having 10+ different projects ongoing at the same time. Just to detail some interesting facts:
+        </p>
+        <ul>
+            <li>I built my own computer, though it's out of commission at this point</li>
+            <li>I easily have 30+ Spotify playlists of all sorts of varieties, and log way too many hours listening</li>
+            <li>I still have yet to be out of the country</li>
+            <li>Guitar is on my long list of things that I need to learn how to do</li>
+        </ul>
+        <hr>
+        <h3>So what's the point here?</h3>
+        <p>
+            I'm passionate about creating well-designed software systems that solve real-world problems. I believe that the only
+            way to do that is to be constantly learning, and to be constantly failing. So, I want to have a space to look into any
+            sorts of things, share my thoughts, and hopefully get 1% better every day. Understanding what went wrong is the most
+            important step in understanding how to make something better.
+        </p>
+        <a href="#" class="bottom-link">Click here to check out some of the articles</a>   
+     </div>
+  </main>
+
+  <footer>
+    <span>© 2026 Lane Turner's Website. All rights reserved.</span>
+    <span>Just a guy with a passion for software architecture.</span>
+  </footer>
+</body>
+</html>
